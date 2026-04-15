@@ -1,0 +1,10 @@
+What should you do with stupid questions?,,,,Don't ask stupid questions!,,,,There are no stupid questions.
+Computer processors only understand one language.,,,,False.,,,,True.
+What is an algorithm?,,,,A complex mathematical concept that is used to translate English into code.;;;;A collection of files that forms a program.,,,,An ordered list of instructions to complete a task.
+Which command is used to navigate within folders on both Mac, Linux and Windows?,,,,goto;;;;gd;;;;gt,,,,cd
+Which browser do we recommend to use for JavaScript development when following Thinking & Creating with Code?,,,,Google Chrome;;;;Apple Safari;;;;Microsoft Edge;;;;Microsoft Internet Explorer,,,,Mozilla Firefox
+How do you run Python programs?,,,,By simply double-clicking on the program. Nothing else needed!;;;;By clicking on the Run… icon in your code editor.;;;;By dragging the .py file into your web browser.,,,,By typing python and the name of the source code file in the terminal.
+Which of these is a correct Python string?,,,,Hello !;;;;"Hello" !;;;;string(Hello),,,,"Hello !"
+Which result would "3" + 2 produce in Python?,,,,32;;;;5,,,,Nothing. The program would crash and Python would generate an error!
+What would be the result of "7" + "1" in JavaScript?,,,,8;;;;undefined;;;;0;;;;7,,,,71
+What is a function parameter?,,,,A value inside a function that will never change.;;;;A variable used to store the return value of a function.,,,,A value that functions can take and which can be used like a variable within the function.
